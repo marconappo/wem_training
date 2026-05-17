@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_app_route">
+    <sys_ux_app_route action="INSERT_OR_UPDATE">
+        <app_config display_value="WEM App Config">e2069f8746b00710386210b4b0647447</app_config>
+        <description/>
+        <extension_point/>
+        <fields>table,sysId</fields>
+        <icon/>
+        <interoperable>false</interoperable>
+        <name>KB</name>
+        <optional_parameters/>
+        <order>0</order>
+        <parent_macroponent display_value="Workspace App Shell">c276387cc331101080d6d3658940ddd2</parent_macroponent>
+        <parent_macroponent_composition_element_id/>
+        <route_type>kb_view</route_type>
+        <screen_type display_value="KB">e2069f87efb00710e4bae4be58240137</screen_type>
+        <sys_class_name>sys_ux_app_route</sys_class_name>
+        <sys_created_by>aes.creator</sys_created_by>
+        <sys_created_on>2026-05-16 19:16:20</sys_created_on>
+        <sys_id>ee069f877bb00710b1c78b6060852837</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>KB</sys_name>
+        <sys_package display_value="WEM" source="x_431105_wem">d0735b0383b00710789878c6feaad3f8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="WEM">d0735b0383b00710789878c6feaad3f8</sys_scope>
+        <sys_update_name>sys_ux_app_route_ee069f877bb00710b1c78b6060852837</sys_update_name>
+        <sys_updated_by>aes.creator</sys_updated_by>
+        <sys_updated_on>2026-05-16 19:16:20</sys_updated_on>
+    </sys_ux_app_route>
+    <sys_translated_text action="delete_multiple" query="documentkey=ee069f877bb00710b1c78b6060852837"/>
+</record_update>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission">
+    <par_dashboard_permission action="INSERT_OR_UPDATE">
+        <can_read>true</can_read>
+        <can_share>false</can_share>
+        <can_write>false</can_write>
+        <dashboard display_value="WEM">021697c783b00710789878c6feaad36d</dashboard>
+        <group/>
+        <owner>false</owner>
+        <role display_value="x_431105_wem.admin" name="x_431105_wem.admin">7c73db0383b00710789878c6feaad36e</role>
+        <sys_class_name>par_dashboard_permission</sys_class_name>
+        <sys_created_by>aes.creator</sys_created_by>
+        <sys_created_on>2026-05-16 19:16:36</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7e161bc783b00710789878c6feaad32f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>021697c783b00710789878c6feaad36d</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="WEM" source="x_431105_wem">d0735b0383b00710789878c6feaad3f8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="WEM">d0735b0383b00710789878c6feaad3f8</sys_scope>
+        <sys_update_name>par_dashboard_permission_7e161bc783b00710789878c6feaad32f</sys_update_name>
+        <sys_updated_by>aes.creator</sys_updated_by>
+        <sys_updated_on>2026-05-16 19:16:36</sys_updated_on>
+        <user/>
+    </par_dashboard_permission>
+</record_update>

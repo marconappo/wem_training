@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">1e1697c783b00710789878c6feaad3ab</canvas>
+        <component display_value="Heading">1f6e0643eca7a637e36bd7833549ec9e</component>
+        <component_props>{"variant":"header-primary","label":"Happening Now","wontWrap":false,"hasNoMargin":false,"level":"1","filterConfigurations":[],"noDebounce":"","contextMenuActions":[]}</component_props>
+        <h>3</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>aes.creator</sys_created_by>
+        <sys_created_on>2026-05-16 19:16:34</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9e1697c783b00710789878c6feaad3f2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="WEM" source="x_431105_wem">d0735b0383b00710789878c6feaad3f8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="WEM">d0735b0383b00710789878c6feaad3f8</sys_scope>
+        <sys_update_name>par_dashboard_widget_9e1697c783b00710789878c6feaad3f2</sys_update_name>
+        <sys_updated_by>aes.creator</sys_updated_by>
+        <sys_updated_on>2026-05-16 19:16:34</sys_updated_on>
+        <visualization/>
+        <w>47</w>
+        <widget_props/>
+        <x>0</x>
+        <y>0</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="WEM">d0735b0383b00710789878c6feaad3f8</application>
+        <file_path/>
+        <instance_id>eed6afb91b22b95cfe1b43f4bd4bcbc8</instance_id>
+        <instance_name>dev214984</instance_name>
+        <name>par_dashboard_widget_9e1697c783b00710789878c6feaad3f2</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">1e1697c783b00710789878c6feaad3ab</canvas><component display_value="Heading">1f6e0643eca7a637e36bd7833549ec9e</component><component_props>{"variant":"header-primary","label":"Happening Now","wontWrap":false,"hasNoMargin":false,"level":"1","filterConfigurations":[],"noDebounce":"","contextMenuActions":[]}</component_props><h>3</h><name/><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>aes.creator</sys_created_by><sys_created_on>2026-05-16 19:16:34</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>9e1697c783b00710789878c6feaad3f2</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="WEM" source="x_431105_wem">d0735b0383b00710789878c6feaad3f8</sys_package><sys_policy/><sys_scope display_value="WEM">d0735b0383b00710789878c6feaad3f8</sys_scope><sys_update_name>par_dashboard_widget_9e1697c783b00710789878c6feaad3f2</sys_update_name><sys_updated_by>aes.creator</sys_updated_by><sys_updated_on>2026-05-16 19:16:34</sys_updated_on><visualization/><w>47</w><widget_props/><x>0</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>942440889</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>f073db0383b00710789878c6feaad35f</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>aes.creator</sys_created_by>
+        <sys_created_on>2026-05-16 19:16:34</sys_created_on>
+        <sys_id>921697c783b00710789878c6feaad3f6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e32380c0c0000001</sys_recorded_at>
+        <sys_updated_by>aes.creator</sys_updated_by>
+        <sys_updated_on>2026-05-16 19:16:34</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>521697c730b0071030ed29d4b546d9f5</update_guid>
+        <update_guid_history>521697c730b0071030ed29d4b546d9f5:942440889</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">3a16d7c783b00710789878c6feaad3ce</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>aes.creator</sys_created_by>
+        <sys_created_on>2026-05-16 19:16:36</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>0d54d0e7c76f40578924b6b409c63df1</sys_id>
+        <sys_metadata>9e1697c783b00710789878c6feaad3f2</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="WEM" source="x_431105_wem">d0735b0383b00710789878c6feaad3f8</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="WEM">d0735b0383b00710789878c6feaad3f8</sys_scope>
+        <sys_scope_delete display_value="">2a3a00c223e64110b708e605690c3e90</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_9e1697c783b00710789878c6feaad3f2</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_9e1697c783b00710789878c6feaad3f2">921697c783b00710789878c6feaad3f6</sys_update_version>
+        <sys_updated_by>aes.creator</sys_updated_by>
+        <sys_updated_on>2026-05-16 19:16:36</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

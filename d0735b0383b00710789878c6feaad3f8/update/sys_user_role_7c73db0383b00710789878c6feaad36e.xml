@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Default admin role</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>l9NBp4ijGDqrT7YB7/S230A1EgMZRBZfcJSmUEz55D0=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_431105_wem.admin</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>admin</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>aes.creator</sys_created_by>
+        <sys_created_on>2026-05-16 19:05:00</sys_created_on>
+        <sys_id>7c73db0383b00710789878c6feaad36e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_431105_wem.admin</sys_name>
+        <sys_package display_value="WEM" source="x_431105_wem">d0735b0383b00710789878c6feaad3f8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="WEM">d0735b0383b00710789878c6feaad3f8</sys_scope>
+        <sys_update_name>sys_user_role_7c73db0383b00710789878c6feaad36e</sys_update_name>
+        <sys_updated_by>aes.creator</sys_updated_by>
+        <sys_updated_on>2026-05-16 19:05:00</sys_updated_on>
+    </sys_user_role>
+</record_update>
