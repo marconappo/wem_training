@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="DELETE">
+        <sc_cat_item display_value="Solicitud de elaboración del borrador de la plusvalía">4f041d9b83704710789878c6feaad366</sc_cat_item>
+        <sc_category display_value="Can We Help You?">e15706fc0a0a0aa7007fc21e1ab70c2f</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>aes.creator</sys_created_by>
+        <sys_created_on>2026-05-17 04:45:19</sys_created_on>
+        <sys_id>61489d1783b04710789878c6feaad35b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Can We Help You?.Solicitud de elaboración del borrador de la plusvalía</sys_name>
+        <sys_package display_value="WEM" source="x_431105_wem">d0735b0383b00710789878c6feaad3f8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="WEM">d0735b0383b00710789878c6feaad3f8</sys_scope>
+        <sys_update_name>sc_cat_item_category_61489d1783b04710789878c6feaad35b</sys_update_name>
+        <sys_updated_by>aes.creator</sys_updated_by>
+        <sys_updated_on>2026-05-17 04:45:19</sys_updated_on>
+    </sc_cat_item_category>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="WEM">d0735b0383b00710789878c6feaad3f8</application>
+        <file_path/>
+        <instance_id>eed6afb91b22b95cfe1b43f4bd4bcbc8</instance_id>
+        <instance_name>dev214984</instance_name>
+        <name>sc_cat_item_category_61489d1783b04710789878c6feaad35b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category"><sc_cat_item_category action="INSERT_OR_UPDATE"><sc_cat_item display_value="Solicitud de elaboración del borrador de la plusvalía">4f041d9b83704710789878c6feaad366</sc_cat_item><sc_category display_value="Can We Help You?">e15706fc0a0a0aa7007fc21e1ab70c2f</sc_category><sys_class_name>sc_cat_item_category</sys_class_name><sys_created_by>aes.creator</sys_created_by><sys_created_on>2026-05-17 04:45:19</sys_created_on><sys_id>61489d1783b04710789878c6feaad35b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Can We Help You?.Solicitud de elaboración del borrador de la plusvalía</sys_name><sys_package display_value="WEM" source="x_431105_wem">d0735b0383b00710789878c6feaad3f8</sys_package><sys_policy/><sys_scope display_value="WEM">d0735b0383b00710789878c6feaad3f8</sys_scope><sys_update_name>sc_cat_item_category_61489d1783b04710789878c6feaad35b</sys_update_name><sys_updated_by>aes.creator</sys_updated_by><sys_updated_on>2026-05-17 04:45:19</sys_updated_on></sc_cat_item_category></record_update>]]></payload>
+        <payload_hash>-1708966111</payload_hash>
+        <record_name>Can We Help You?.Solicitud de elaboración del borrador de la plusvalía</record_name>
+        <reverted_from/>
+        <source>f8bec5df83304710789878c6feaad370</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>aes.creator</sys_created_by>
+        <sys_created_on>2026-05-17 04:45:19</sys_created_on>
+        <sys_id>79489d1783b04710789878c6feaad362</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e3440c1b30000001</sys_recorded_at>
+        <sys_updated_by>aes.creator</sys_updated_by>
+        <sys_updated_on>2026-05-17 04:45:19</sys_updated_on>
+        <type>Catalog Item Category</type>
+        <update_guid>35489d17a1b04710b58f4320752a6561</update_guid>
+        <update_guid_history>35489d17a1b04710b58f4320752a6561:-1708966111</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Can We Help You?.Solicitud de elaboración del borrador de la plusvalía">fa68d15783b04710789878c6feaad36a</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>aes.creator</sys_created_by>
+        <sys_created_on>2026-05-17 04:45:57</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_category">sc_cat_item_category</sys_db_object>
+        <sys_id>a19b32644dc74ec8bb894d808584c049</sys_id>
+        <sys_metadata>61489d1783b04710789878c6feaad35b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Can We Help You?.Solicitud de elaboración del borrador de la plusvalía</sys_name>
+        <sys_package display_value="WEM" source="x_431105_wem">d0735b0383b00710789878c6feaad3f8</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="WEM">d0735b0383b00710789878c6feaad3f8</sys_scope>
+        <sys_scope_delete display_value="">2a3a00c223e64110b708e605690c3e90</sys_scope_delete>
+        <sys_update_name>sc_cat_item_category_61489d1783b04710789878c6feaad35b</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_category_61489d1783b04710789878c6feaad35b">79489d1783b04710789878c6feaad362</sys_update_version>
+        <sys_updated_by>aes.creator</sys_updated_by>
+        <sys_updated_on>2026-05-17 04:45:57</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

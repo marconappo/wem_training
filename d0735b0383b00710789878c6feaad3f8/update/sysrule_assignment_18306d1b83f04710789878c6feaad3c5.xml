@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sysrule_assignment">
+    <sysrule_assignment action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_431105_wem_plusvalia">assignment_groupISEMPTY<item endquery="false" field="assignment_group" goto="false" newquery="false" operator="ISEMPTY" or="false" value=""/>
+        </condition>
+        <description/>
+        <group display_value="Gestores Plusvalias" name="Gestores Plusvalias">c98f59d783f04710789878c6feaad30f</group>
+        <match_conditions>ALL</match_conditions>
+        <name>Gestores Plusvalias </name>
+        <order>100</order>
+        <script/>
+        <sys_class_name>sysrule_assignment</sys_class_name>
+        <sys_created_by>aes.creator</sys_created_by>
+        <sys_created_on>2026-05-17 05:24:51</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>18306d1b83f04710789878c6feaad3c5</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Gestores Plusvalias </sys_name>
+        <sys_overrides/>
+        <sys_package display_value="WEM" source="x_431105_wem">d0735b0383b00710789878c6feaad3f8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="WEM">d0735b0383b00710789878c6feaad3f8</sys_scope>
+        <sys_update_name>sysrule_assignment_18306d1b83f04710789878c6feaad3c5</sys_update_name>
+        <sys_updated_by>aes.creator</sys_updated_by>
+        <sys_updated_on>2026-05-17 05:27:25</sys_updated_on>
+        <table>x_431105_wem_plusvalia</table>
+        <user/>
+    </sysrule_assignment>
+</record_update>

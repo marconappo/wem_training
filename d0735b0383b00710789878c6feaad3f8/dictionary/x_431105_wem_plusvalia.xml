@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element db_object_id="ede4130783b00710789878c6feaad342" extends="task" label="Plusvalia" max_length="40" name="x_431105_wem_plusvalia" text_index="true" type="collection">
+    <element audit="true" db_object_id="ede4130783b00710789878c6feaad342" extends="task" label="Plusvalia" max_length="40" name="x_431105_wem_plusvalia" text_index="true" type="collection">
         <element label="Tiene un documento público notarial" max_length="255" name="tiene_un_documento_publico_notarial" type="boolean"/>
         <element label="Teléfono" max_length="40" name="telefono" type="string"/>
         <element label="Correo electrónico" max_length="40" name="correo_electronico" type="string"/>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_ex_sp_request_source">
+    <sn_ex_sp_request_source action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <all_portals>false</all_portals>
+        <description/>
+        <description_fields>nif_nie_dni,correo_electronico</description_fields>
+        <filter/>
+        <group/>
+        <last_used/>
+        <mobile>false</mobile>
+        <mobile_page/>
+        <order>100</order>
+        <portal_page display_value="ticket">84af292247132100ba13a5554ee4909e</portal_page>
+        <portals>5c54a15383344710789878c6feaad397</portals>
+        <roles/>
+        <sys_class_name>sn_ex_sp_request_source</sys_class_name>
+        <sys_created_by>aes.creator</sys_created_by>
+        <sys_created_on>2026-05-17 06:07:17</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>0aea69df83344710789878c6feaad3e1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Plusvalia Portal</sys_name>
+        <sys_package display_value="WEM" source="x_431105_wem">d0735b0383b00710789878c6feaad3f8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="WEM">d0735b0383b00710789878c6feaad3f8</sys_scope>
+        <sys_update_name>sn_ex_sp_request_source_0aea69df83344710789878c6feaad3e1</sys_update_name>
+        <sys_updated_by>aes.creator</sys_updated_by>
+        <sys_updated_on>2026-05-17 06:07:17</sys_updated_on>
+        <table>x_431105_wem_plusvalia</table>
+        <title>Plusvalia Portal</title>
+        <title_field>nombre_y_apellidos</title_field>
+        <user/>
+    </sn_ex_sp_request_source>
+    <sys_translated_text action="delete_multiple" query="documentkey=0aea69df83344710789878c6feaad3e1"/>
+</record_update>
